@@ -99,7 +99,7 @@ Outside of research, I have a background in art and enjoy creating work inspired
     <img src="/images/art-02.jpg" alt="Artwork by Cindy Wang">
   </a>
 
-  <a href="/images/art-03.jpg">
-    <img src="/images/art-03.jpg" alt="Artwork by Cindy Wang">
+  <a href="/images/art-4.jpg">
+    <img src="/images/art-4.jpg" alt="Artwork by Cindy Wang">
   </a>
 </div>
