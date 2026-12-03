@@ -33,6 +33,8 @@ Feel free to contact me at cindywang[at]cornell.edu
 ## Publications
 
 {: reversed="reversed"}
+9. **Wang, C.**, Green, B., Visioni, D., MacMartin, D., Kamguem, J. "Tropical wind errors limit lower-stratospheric Lagrangian predictability: a systematic evaluation of ERA5-driven trajectories with Loon superpressure balloons." In prep
+
 8. **Wang, C.**, Visioni, D., Clark, B., Labe, Z. M., Jong, Bor-ting. "Uncertainty in Regional Monsoon Responses to Solar Radiation Modification Is Greater Across Models Than Across Strategies." EGUsphere [preprint](https://egusphere.copernicus.org/preprints/2026/egusphere-2026-6788/), 2026.
 
 7. Hirasawa, H., von Salzen, K., Henry, M., Smith, J., Bender, F. A.-M., **Wang, C.**, Doherty, S., Wood, R., Rasch, P. J., and Haywood, J.: On the Range of Marine Cloud Brightening Radiative Forcing across Earth System Models, EGUsphere [preprint](https://doi.org/10.5194/egusphere-2026-5460), 2026.
