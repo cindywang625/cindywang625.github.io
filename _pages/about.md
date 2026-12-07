@@ -18,7 +18,7 @@ author_profile: true
 
 I am a Postdoctoral Research Associate with the [Cornell Engineering Climate Initiative](https://climate-engineering.mae.cornell.edu/) at Cornell University. I received my Ph.D. in Atmospheric & Oceanic Sciences from the [Program in Atmospheric and Oceanic Sciences](https://aos.princeton.edu/) at Princeton University in 2025. My work uses global climate and atmospheric chemistry models to examine interactions between atmospheric aerosols, clouds, chemistry, and climate, with an emphasis on understanding the impacts of climate intervention strategies.
 
-I am also a Contributing Author for the IPCC Working Group I Seventh Assessment Report (AR7).
+I am also a Contributing Author for the IPCC Working Group I Seventh Assessment Report (AR7). I am also the co-chair for the 2028 GRS: Climate Engineering.
 
 Feel free to contact me at cindywang[at]cornell.edu
 
@@ -39,7 +39,7 @@ Feel free to contact me at cindywang[at]cornell.edu
 
 7. Hirasawa, H., von Salzen, K., Henry, M., Smith, J., Bender, F. A.-M., **Wang, C.**, Doherty, S., Wood, R., Rasch, P. J., and Haywood, J.: On the Range of Marine Cloud Brightening Radiative Forcing across Earth System Models, EGUsphere [preprint](https://doi.org/10.5194/egusphere-2026-5460), 2026.
 
-6. **Wang, C.**, Donner, L., Mahfouz, N. G. A., & Wang, C. “Radiative Feedbacks to Sea Salt Aerosol Engineering in a GFDL Coupled Model.” *Journal of Geophysical Research: Atmospheres*. Under review.
+6. **Wang, C.**, Donner, L., Mahfouz, N. G. A., & Wang, C. “Radiative Feedbacks to Sea Salt Aerosol Engineering in a GFDL Coupled Model.” *Journal of Geophysical Research: Atmospheres*. In production.
 
 5. **Wang, C.**, Visioni, D., Lee, W. R., Duffey, A., Wentland, C. R., Wheeler, L., Wagman, B., Turbeville, S., Watanabe, S., & Henry, M. "Quantifying the effectiveness of multiple SAI strategies across different dimensions." *Earth's Future*, 14, e2026EF008696, 2026. [doi:10.1029/2026EF008696](https://doi.org/10.1029/2026EF008696) · Interactive version available [here](/files/sai-distance-to-target.html)
 
