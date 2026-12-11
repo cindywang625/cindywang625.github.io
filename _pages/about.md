@@ -51,9 +51,9 @@ Feel free to contact me at cindywang[at]cornell.edu
 
 1. Takahashi, H., Lebsock, M., Luo, Z. J., Masunaga, H., & **Wang, C.** “Detection and tracking of tropical convective storms based on globally gridded precipitation measurements: Algorithm and survey over the tropics.” *Journal of Applied Meteorology and Climatology*, 60, 403–421, 2021. [doi:10.1175/JAMC-D-20-0171.1](https://doi.org/10.1175/JAMC-D-20-0171.1)
 
-## Talks & Presentations
+## Select Talks & Presentations
 
-- "Uncertainty in Regional Monsoon Responses to Solar Radiation Modification Is Greater Across Models Than Across Strategies." To be presented at American Geophysical Union Fall Meeting, San Francisco, CA, 2026. Oral Presentation.
+- "Uncertainty in Regional Monsoon Responses to Solar Radiation Modification Is Greater Across Models Than Across Strategies." Presented at American Geophysical Union Fall Meeting, San Francisco, CA, 2026. Oral Presentation.
   
 - "Predictability of lower-stratospheric transport from loon balloon observations and LAGRANTO trajectories." Presented at the Atmospheric and Climate Science Seminar, Cornell University, 2026. Oral Presentation
 
